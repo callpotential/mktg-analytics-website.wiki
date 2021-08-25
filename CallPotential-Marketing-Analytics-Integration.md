@@ -6,4 +6,4 @@ It is also recommended that if your lead creation process utilizes multiple page
 
 Here is a video walking you through how to utilize the SDK.
 
-https://youtu.be/BnrGEGGj7kY
+[https://youtu.be/BnrGEGGj7kY](https://youtu.be/BnrGEGGj7kY)
